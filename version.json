@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "b80461f3a407b7ccd4b3b4b9d2c0705efca5ddadad846a6f6603f80d80214380",
-  "notes": "Verification des mises a jour toutes les 5 minutes meme application ouverte, avec page Mise a jour en cours puis installation et relance."
+  "sha256": "4d666103e61b6bd65530d2ac5902584c7d222cd408c72e7d355c890a501bf111",
+  "notes": "Application ouverte : fenetre Mise a jour disponible avec Installer / Plus tard. Installation automatique uniquement au lancement ou apres clic sur Installer."
 }
