@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "4f7ed467327b1656350c10248b66ce830d044b83f9abd1e3ea0a4c0aff9be05a",
-  "notes": "Mises a jour a distance via GitHub. Vos donnees ne changent pas."
+  "sha256": "cf4e346963f9d984efd8edaf1a36d31193fc4b40ed4f50821e1b544eeb09b010",
+  "notes": "Mise a jour automatique au lancement, demarrage en arriere-plan, notifications fiables, fichier de donnees v2 isole, correction des evenements en double."
 }
