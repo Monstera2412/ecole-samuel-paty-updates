@@ -1,8 +1,8 @@
 {
-  "version": "1.3.9",
+  "version": "1.3.10",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "4d1873703106d5216b186306dd3a4c9fc97a2c7accb5ca1e11f19cbb3782070b",
-  "notes": "Texte A propos mis a jour : verification a chaque ouverture et toutes les 5 minutes, installation apres clic sur Installer.",
+  "sha256": "785346038d5450bca144061e04c23029f3cc3a18f9236032276036610991a3a9",
+  "notes": "EXE : verification des mises a jour fiable a chaque ouverture de la fenetre et toutes les 5 minutes.",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/ecole-samuel-paty.apk",
-  "apkSha256": "48c3e77f904fbd997735aa41171bedcb1f00f0d01bf4fde32be245735bfeb57f"
+  "apkSha256": "ca3af0ff56d1effa2b0aaf70fc853ea62d95252291b78a4a31ea5c7e4900ba9a"
 }
