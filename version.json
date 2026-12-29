@@ -1,8 +1,8 @@
 {
-  "version": "1.3.19",
+  "version": "1.3.20",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "98eefe89a7a14fc225b65b2c59e69f1428a2c35f77da776f124f32fbe4b38535",
-  "notes": "A propos : quand une mise a jour est disponible (meme apres Plus tard), un bandeau indique la version et le bouton devient Installer.",
-  "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/ecole-samuel-paty.apk",
-  "apkSha256": "fcaa89a55032f94743ec1cd714f818c8e9f58d00cc4dd94b5b89e25b17622b11"
+  "sha256": "7599fff90b58d218a208143aeec18366bbf7289177470f540a6b6312b48f212a",
+  "notes": "L'APK s'appelle toujours E.P. Samuel Paty.apk (fichier local et telechargement des mises a jour).",
+  "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
+  "apkSha256": "d6effce1ab94cbcb71ab00e5eacae874c88c2c6e9befa378682ed0b07fea4acf"
 }
