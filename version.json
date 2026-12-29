@@ -1,6 +1,6 @@
 {
-  "version": "1.3.5",
+  "version": "1.3.6",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "8291ecc60bcabd755d34ec37f1a188cb26d90924160fa40ac4730b4178503219",
-  "notes": "Notifications corrigees (alarmes nommees, plus de rappels aleatoires), message de fermeture retire, comportement application sans fenetre Edge, popup maj chaque jour."
+  "sha256": "d9da211d58eedb46f5a0ea6f84ed238752e41166b3a5303005a71b4830d120c9",
+  "notes": "L'EXE peut etre renomme sans risque : profil, session, alarmes, instance unique et demarrage auto utilisent un identifiant fixe."
 }
