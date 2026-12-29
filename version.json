@@ -1,6 +1,8 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "d9da211d58eedb46f5a0ea6f84ed238752e41166b3a5303005a71b4830d120c9",
-  "notes": "L'EXE peut etre renomme sans risque : profil, session, alarmes, instance unique et demarrage auto utilisent un identifiant fixe."
+  "sha256": "707e8945f865ecae6623a12e0d18562377f9b47be4226c2f81e3b718c5a6b80f",
+  "notes": "Mise a jour integree de l'APK Android : popup, telechargement, verification et installation. EXE inchange (renommable).",
+  "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/ecole-samuel-paty.apk",
+  "apkSha256": "3558fe64433556bca57b2ed5f9010a830d2367433d705f4fcc7ec8e66a0337a1"
 }
