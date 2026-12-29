@@ -1,8 +1,8 @@
 {
-  "version": "1.3.21",
+  "version": "1.3.22",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "084a6dd475c583e786fa97a21f003244cad9fb42f1656526b9f14b9b5f52b973",
-  "notes": "Signalement de bug APK : reponse 204 sans contenu geree par le pont natif (plus d'erreur Failed to construct Response).",
+  "sha256": "3ed448bf05542d47143cca6c5367533779718226fe444057027f4544acdfb398",
+  "notes": "EXE : clic sur l'EXE ou le raccourci pour rouvrir l'interface meme apres un lancement cache ; icone de l'application en format Windows complet (petites tailles nettes dans l'explorateur).",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "46081258cb9b97db55ef0d51023eb59f8cdc10f8dfbee71680efb5820ca0cc36"
+  "apkSha256": "8443e27f47af008c6670ef63db33566bca75a54c6f80f974274f93bb5aa6eb51"
 }
