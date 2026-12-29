@@ -1,8 +1,8 @@
 {
-  "version": "1.3.12",
+  "version": "1.3.13",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "32b2196f63c208e0f54ede27f7fb8579d3642d68a840b54d3cfccebc0eedd821",
-  "notes": "Verification des mises a jour lancee immediatement a chaque ouverture de l'interface.",
+  "sha256": "3d7ae9f07c821d2c195891989085a7b656bd4ed100ea23ef7a682a858497b139",
+  "notes": "A propos aussi chez les enseignants ; APK : verification des mises a jour a chaque retour dans l'application, permission de notification Android reelle et clic sur notification qui rouvre l'app.",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/ecole-samuel-paty.apk",
-  "apkSha256": "78a5f96813c938a64af5b6a6cee3d4608eebd81e657397524102b56e61237792"
+  "apkSha256": "fc3828a2158a7a4cdbb9fcd15b3a0d16c2731c8703411bd17c16cff2edc6818b"
 }
