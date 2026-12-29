@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "cf4e346963f9d984efd8edaf1a36d31193fc4b40ed4f50821e1b544eeb09b010",
-  "notes": "Mise a jour automatique au lancement, demarrage en arriere-plan, notifications fiables, fichier de donnees v2 isole, correction des evenements en double."
+  "sha256": "f34bbf62d6dab1a5543549f743e01dc5912eee6b4c68a08b2ecb988a39e886ca",
+  "notes": "Bouton Signaler un probleme dans l'en-tete : les messages sont enregistres dans signalements-bugs.xlsx sur Nextcloud."
 }
