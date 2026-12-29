@@ -1,8 +1,8 @@
 {
-  "version": "1.3.16",
+  "version": "1.3.17",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "9207363518d3f3ccb7447ef5c8e04e1681bee2685568f561e43e9da17adfcc09",
-  "notes": "Les notifications dans l'interface (pop-up du haut et pop-up du bas) disparaissent apres 5 secondes ; bouton Signaler un probleme plus visible, toujours en haut a droite des Parametres.",
+  "sha256": "13e49cc260291ca89869d2ffee817aeca7c2fe81ccbd48bd309855c73e070c41",
+  "notes": "Signalement de bug APK : encodage du fichier plus sur (plus de depassement de pile possible) et message d'erreur detaillant la vraie cause si le pont natif echoue.",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/ecole-samuel-paty.apk",
-  "apkSha256": "4f42ce60b625d8ee43bf94062308d57ca33ca74d8dbe8bdcc133344cd7b53ec2"
+  "apkSha256": "18eb3627b3009bb809064522b87aff11bc949b74e9e4ae5a578aa0812768ada7"
 }
