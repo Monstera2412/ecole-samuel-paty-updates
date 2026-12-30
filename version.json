@@ -1,10 +1,10 @@
 {
-  "version": "1.3.45",
+  "version": "1.3.46",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "92186655ec1a66005bb8dbabf00fd79a823a9deac54901794d0da9255b431c11",
-  "notes": "Android : un clic sur la notification Mise a jour disponible lance directement l'installation (plus besoin d'ouvrir l'app puis Installer)",
+  "sha256": "dcff2e688b551a64448a53df6f6e20d78fa822cd28575b5dd7d5cc9127f41de1",
+  "notes": "Android : la verification de mise a jour se lance des que l'app s'ouvre (plus d'attente avant que le pop-up apparaisse) et ne lit plus une ancienne version en cache",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "0a504df9fe5e1ebe5a9b567afd66e89b95cdaf1b604379ed8b76bf39cb96f62a",
+  "apkSha256": "8999856be0a2119db430d8fb2633cc06533fdc0a8a9b52ecdeaad2de58b72ff7",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
@@ -20,6 +20,7 @@
     { "version": "1.3.42", "notes": "Suppression du pop-up batterie au demarrage de l'APK Android (plus necessaire)" },
     { "version": "1.3.43", "notes": "Android : verification Nextcloud toutes les 15 s meme en arriere-plan sans notification permanente ; suppression du pop-up batterie" },
     { "version": "1.3.44", "notes": "Pop-ups en bas de l'application : places plus bas et legerement plus gros (texte, icones, carte)" },
-    { "version": "1.3.45", "notes": "Android : un clic sur la notification Mise a jour disponible lance directement l'installation (plus besoin d'ouvrir l'app puis Installer)" }
+    { "version": "1.3.45", "notes": "Android : un clic sur la notification Mise a jour disponible lance directement l'installation (plus besoin d'ouvrir l'app puis Installer)" },
+    { "version": "1.3.46", "notes": "Android : la verification de mise a jour se lance des que l'app s'ouvre (plus d'attente avant que le pop-up apparaisse) et ne lit plus une ancienne version en cache" }
   ]
 }
