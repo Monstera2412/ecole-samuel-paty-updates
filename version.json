@@ -1,10 +1,10 @@
 {
-  "version": "1.3.41",
+  "version": "1.3.42",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "81d6779309040bddfd08844eeae2442b6de22639842aef4e6e9b7553ce368943",
-  "notes": "Android : plus de notification permanente « Application active en arrière-plan » ; les notifications (absences, événements, mise à jour, test) arrivent toujours quand l'app est en arrière-plan ou balayée des récents (vérification périodique sans service visible)",
+  "sha256": "4f25147a4e23c7d81565dd95c08cf4fead19c8ed3a0fde7092131a4c56cf9820",
+  "notes": "Suppression du pop-up batterie au demarrage de l'APK Android (plus necessaire)",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "2efa8af1ef860afbea88f100940b84f9d4cf9cc7bd77f9ea7276ccbb8c2b3601",
+  "apkSha256": "50d36bdeeed50c77ccd099a13d390e6aedf48232267d434eee36bd27062751ae",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
@@ -16,6 +16,7 @@
     { "version": "1.3.38", "notes": "Parametres directeur : nouveau bouton Tester sur tous les appareils qui envoie une notification systeme de test a tous les appareils via Nextcloud (y compris telephones Android en arriere-plan)" },
     { "version": "1.3.39", "notes": "Android : pop-up au demarrage si l'application n'est pas autorisee a fonctionner sans restriction de batterie, avec bouton qui ouvre directement la page de parametres pour l'activer (necessaire pour les notifications app fermee)" },
     { "version": "1.3.40", "notes": "Absences : nouvel onglet Toutes les absences (plus récente en haut) avec boutons Modifier et Supprimer. Pop-ups du bas : glissement fluide, empilement avec traits derrière, 5 secondes comptées seulement quand le pop-up est devant." },
-    { "version": "1.3.41", "notes": "Android : plus de notification permanente « Application active en arrière-plan » ; les notifications (absences, événements, mise à jour, test) arrivent toujours quand l'app est en arrière-plan ou balayée des récents (vérification périodique sans service visible)" }
+    { "version": "1.3.41", "notes": "Android : plus de notification permanente « Application active en arrière-plan » ; les notifications (absences, événements, mise à jour, test) arrivent toujours quand l'app est en arrière-plan ou balayée des récents (vérification périodique sans service visible)" },
+    { "version": "1.3.42", "notes": "Suppression du pop-up batterie au demarrage de l'APK Android (plus necessaire)" }
   ]
 }
