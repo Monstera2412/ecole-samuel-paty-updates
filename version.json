@@ -1,12 +1,13 @@
 {
-  "version": "1.3.32",
+  "version": "1.3.33",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "d90a4a413bc573f0f2622fba3c60849fec2748e11a6a19b922e258a883468be2",
-  "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée",
+  "sha256": "fa83c8761becf367c93651c28ca6c623605a8eb528c7de624bdc8c52ef262b3b",
+  "notes": "Memo 'Signaler un bug' : vu une seule fois par membre, tous appareils confondus ; le memo n'apparait plus avant la fin de la synchro initiale, il est pousse immediatement vers Nextcloud et conserve lors des fusions de comptes",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "c376b4581f2a7b65ab3904e7e8591a5dcd786722fea8b8579a2ed224ac74f096",
+  "apkSha256": "61283e19039603ccbd7ac7d429aa6ab4b9dddd82f391e2722922ed12754efd31",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
-    { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" }
+    { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
+    { "version": "1.3.33", "notes": "Memo 'Signaler un bug' : vu une seule fois par membre, tous appareils confondus ; le memo n'apparait plus avant la fin de la synchro initiale, il est pousse immediatement vers Nextcloud et conserve lors des fusions de comptes" }
   ]
 }
