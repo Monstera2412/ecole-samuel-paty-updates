@@ -1,8 +1,8 @@
 {
-  "version": "1.3.27",
+  "version": "1.3.28",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "285f6ee00956b0ab14f462fe353e8b4fa95e89eb1a420c6bbf8c7b444dbf329d",
-  "notes": "Bouton Bug ou idee : le bouton Signaler un probleme devient Bug ou idee ? ; Message au developpeur : le popup indique que le message est transmis au developpeur et corrige ou ajoute a la prochaine mise a jour",
+  "sha256": "dd0e803a7af67be473ab7c8c20d0ff030e58f1950795df07c0311b8467527cdb",
+  "notes": "Refonte de la fiche eleve : en-tete clair, informations cles en tuiles, 3 onglets (Vue d'ensemble, Scolarite, Suivi), gestion regroupee en bas ; Icone plus arrondie et rafraichissement du cache d'icones Windows apres mise a jour ; Barre des taches : nouvelles tentatives d'epinglage automatique au lancement",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "54d8b16663e0333a67a3f77799cd409a584b63050e06700fefc1d7d691f2e922"
+  "apkSha256": "e8de9ac96c714a7be28489ba01e044b8e92c9aff7b7f2077db70e4c2f2597704"
 }
