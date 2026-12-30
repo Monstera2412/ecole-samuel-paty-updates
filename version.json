@@ -1,8 +1,8 @@
 {
-  "version": "1.3.29",
+  "version": "1.3.30",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "0030702253b04d4b4b66ff0414c45f5bc461660076118a8d48a3b1c8d42b8ba8",
-  "notes": "Memo Bug ou idee : le memo de premiere ouverture des parametres ne s'affiche plus jamais apres avoir ete vu par un membre (souvenir local par membre en plus du compte synchronise)",
+  "sha256": "43b7294973d6b372157f35dade3e5cc07eaf6af498b9c611aff7e73b3ecf766b",
+  "notes": "Mise a jour : textes de l'ecran de mise a jour en blanc pour bien lire ; Raccourcis : un seul raccourci Bureau et menu Demarrer, les anciens et doublons sont supprimes automatiquement, plus deCreation a chaque mise a jour ; Icone : coins plus arrondis et rafraichissement du cache Windows ; Notifications : le test affiche succes quand le pont natif fonctionne (plus de faux message d'erreur)",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "2395bd28f01f124b1891d1f4fa5c5999794c88b9dd7adce51eb1acc500936bd0"
+  "apkSha256": "0d2eb5faa86383231daedf64d09c27a036bbb76cfa0562c2cadf318d9236c929"
 }
