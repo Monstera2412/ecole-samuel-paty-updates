@@ -1,10 +1,10 @@
 {
-  "version": "1.3.51",
+  "version": "1.3.52",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "ad638f68dba42a8de37831f02c7b99ddc21650701267feb474f5fa9867a2990b",
-  "notes": "Reglages : carte Importer des eleves (CSV) retiree ; Dossier Nextcloud, Sauvegarde de secours et Restaurer une sauvegarde deplaces dans la Zone de danger",
+  "sha256": "4aba05b29877852c2954d4f5d01f1b4c98859593131d34dee93baa62ae707497",
+  "notes": "Mise a jour Windows : plus d'erreur Empreinte incorrecte quand une nouvelle version est publiee pendant la mise a jour (relance automatique de la verification et du telechargement, jusqu'a 3 essais)",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "15a3fbc99742e79434af4e3e8dc22aa00a064983874a9ac884e8b9361237c3a5",
+  "apkSha256": "8531a61a20fd58c87f86c1bb091ea0882afa2f10c757c042de0afe83e11056c0",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
@@ -26,6 +26,7 @@
     { "version": "1.3.48", "notes": "Page Reglages reorganisee : cartes uniformisees (meme en-tete avec icone), section A propos separee avec seulement le bloc version et mises a jour, Zone de danger regroupee a la fin" },
     { "version": "1.3.49", "notes": "Android : l'ecran systeme d'installation de la mise a jour s'ouvre de facon fiable (ouverture depuis l'interface, jusqu'a 3 essais si l'ecran ne s'affiche pas, relance au retour dans l'app)" },
     { "version": "1.3.50", "notes": "Pop-ups du bas : on peut aussi les fermer en les faisant glisser avec le doigt (en plus de la croix), sans attendre les 5 secondes" },
-    { "version": "1.3.51", "notes": "Reglages : carte Importer des eleves (CSV) retiree ; Dossier Nextcloud, Sauvegarde de secours et Restaurer une sauvegarde deplaces dans la Zone de danger" }
+    { "version": "1.3.51", "notes": "Reglages : carte Importer des eleves (CSV) retiree ; Dossier Nextcloud, Sauvegarde de secours et Restaurer une sauvegarde deplaces dans la Zone de danger" },
+    { "version": "1.3.52", "notes": "Mise a jour Windows : plus d'erreur Empreinte incorrecte quand une nouvelle version est publiee pendant la mise a jour (relance automatique de la verification et du telechargement, jusqu'a 3 essais)" }
   ]
 }
