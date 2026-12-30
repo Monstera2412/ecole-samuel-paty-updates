@@ -1,10 +1,10 @@
 {
-  "version": "1.3.37",
+  "version": "1.3.38",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "d921b8b05de4fd1e743539a27db3914521ae53b51a3f1bd4dd6c257e88a78e78",
-  "notes": "Toutes les notifications systeme passent maintenant par le file Nextcloud lu en arriere-plan par Android (meme app balayee des recents) ; notification systeme quand une nouvelle mise a jour est disponible",
+  "sha256": "be1106e1c20af0efe53daf544bf74bcc14e7e666afa08ae586eba04f11cdbee4",
+  "notes": "Parametres directeur : nouveau bouton Tester sur tous les appareils qui envoie une notification systeme de test a tous les appareils via Nextcloud (y compris telephones Android en arriere-plan)",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "8ce7836eeb017e9f437c954a4a0f5826bfa7f15db93b49fc7232e2f4d407ec04",
+  "apkSha256": "0d2b291e0057e2c8580f790cdf726dca0b27b6d8372cfafc93a2bcad57f40d9f",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
@@ -12,6 +12,7 @@
     { "version": "1.3.34", "notes": "Fiche eleve et liste des eleves : affiche si l'eleve est reparti aujourd'hui dans une autre classe, avec le nom de l'enseignant et de la classe d'accueil ; Repartition des eleves : selection multiple et glisser-deposer groupe (deja en 1.3.32)" },
     { "version": "1.3.35", "notes": "Android : service de premier plan active en arriere-plan pour que la synchronisation continue et que les notifications systeme (absence, eleves a repartir, evenements, rappels) arrivent meme quand l'application n'est plus ouverte au premier plan" },
     { "version": "1.3.36", "notes": "Android : file de notifications en arriere-plan lue directement sur le Nextcloud toutes les 15 s, meme apres avoir balaye l'app des applications recentes ; absence et eleves a repartir notifies sans ouvrir l'app" },
-    { "version": "1.3.37", "notes": "Toutes les notifications systeme passent maintenant par le file Nextcloud lu en arriere-plan par Android (meme app balayee des recents) ; notification systeme quand une nouvelle mise a jour est disponible" }
+    { "version": "1.3.37", "notes": "Toutes les notifications systeme passent maintenant par le file Nextcloud lu en arriere-plan par Android (meme app balayee des recents) ; notification systeme quand une nouvelle mise a jour est disponible" },
+    { "version": "1.3.38", "notes": "Parametres directeur : nouveau bouton Tester sur tous les appareils qui envoie une notification systeme de test a tous les appareils via Nextcloud (y compris telephones Android en arriere-plan)" }
   ]
 }
