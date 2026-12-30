@@ -1,8 +1,8 @@
 {
-  "version": "1.3.25",
+  "version": "1.3.26",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "5bc0cae1289920dc4d15a496855256b16760b311ad0a415a6a78e3c38353434d",
-  "notes": "Refonte legere du design : interface plus sobre et mieux organisee, sans retirer aucune fonctionnalite ; Notifications systeme : une absence et la repartition des eleves declenchent maintenant une notification Windows et Android ; Icones de notification : une icone par categorie (absence, photocopie, sauvegarde, evenement, appel, lien, mise a jour) dans le style de l'app",
+  "sha256": "6b6af77af36dadf56ccb5619871b7d0f0d0bf956f15993a965f6cf31a1f2c30b",
+  "notes": "Memo Signaler un probleme : a la premiere ouverture des parametres, la page se grise et le bouton Signaler un probleme est mis en lumiere avec une fleche et une explication (bug ou idee transmis au developpeur, corrige a la prochaine mise a jour) ; Une seule fois par membre, sur tous les appareils",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "ae2a04a766ef679151e3a009d33a077ea3193b82d0e6d923f309a9b6ef41c047"
+  "apkSha256": "74a38e9bc81bc0204132a1c21ce806b5dd22b1082200193ca75e0c32994e5cab"
 }
