@@ -1,10 +1,10 @@
 {
-  "version": "1.3.42",
+  "version": "1.3.43",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "4f25147a4e23c7d81565dd95c08cf4fead19c8ed3a0fde7092131a4c56cf9820",
-  "notes": "Suppression du pop-up batterie au demarrage de l'APK Android (plus necessaire)",
+  "sha256": "90db4b205a7f9dea5e682655e34ebd4ceb1cfeed0a275faf605394bca5db8892",
+  "notes": "Android : verification Nextcloud toutes les 15 s meme en arriere-plan sans notification permanente ; suppression du pop-up batterie",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "50d36bdeeed50c77ccd099a13d390e6aedf48232267d434eee36bd27062751ae",
+  "apkSha256": "cbbb430a506ea702b0f8b09863d0db1a43a69a96298b88abce2582288ba1ae54",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
@@ -17,6 +17,7 @@
     { "version": "1.3.39", "notes": "Android : pop-up au demarrage si l'application n'est pas autorisee a fonctionner sans restriction de batterie, avec bouton qui ouvre directement la page de parametres pour l'activer (necessaire pour les notifications app fermee)" },
     { "version": "1.3.40", "notes": "Absences : nouvel onglet Toutes les absences (plus récente en haut) avec boutons Modifier et Supprimer. Pop-ups du bas : glissement fluide, empilement avec traits derrière, 5 secondes comptées seulement quand le pop-up est devant." },
     { "version": "1.3.41", "notes": "Android : plus de notification permanente « Application active en arrière-plan » ; les notifications (absences, événements, mise à jour, test) arrivent toujours quand l'app est en arrière-plan ou balayée des récents (vérification périodique sans service visible)" },
-    { "version": "1.3.42", "notes": "Suppression du pop-up batterie au demarrage de l'APK Android (plus necessaire)" }
+    { "version": "1.3.42", "notes": "Suppression du pop-up batterie au demarrage de l'APK Android (plus necessaire)" },
+    { "version": "1.3.43", "notes": "Android : verification Nextcloud toutes les 15 s meme en arriere-plan sans notification permanente ; suppression du pop-up batterie" }
   ]
 }
