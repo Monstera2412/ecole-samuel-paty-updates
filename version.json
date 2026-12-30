@@ -1,13 +1,14 @@
 {
-  "version": "1.3.33",
+  "version": "1.3.34",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "fa83c8761becf367c93651c28ca6c623605a8eb528c7de624bdc8c52ef262b3b",
-  "notes": "Memo 'Signaler un bug' : vu une seule fois par membre, tous appareils confondus ; le memo n'apparait plus avant la fin de la synchro initiale, il est pousse immediatement vers Nextcloud et conserve lors des fusions de comptes",
+  "sha256": "1f95a42ced6774a2adfa86deeef92827306f0a9ca5d6b2b89e70ac2f751feb56",
+  "notes": "Fiche eleve et liste des eleves : affiche si l'eleve est reparti aujourd'hui dans une autre classe, avec le nom de l'enseignant et de la classe d'accueil ; Repartition des eleves : selection multiple et glisser-deposer groupe (deja en 1.3.32)",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "61283e19039603ccbd7ac7d429aa6ab4b9dddd82f391e2722922ed12754efd31",
+  "apkSha256": "fc0545cd011e964ac0f475c39036e1d536af1a0cbc4a1e61db97db9c1a6ed1f5",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
-    { "version": "1.3.33", "notes": "Memo 'Signaler un bug' : vu une seule fois par membre, tous appareils confondus ; le memo n'apparait plus avant la fin de la synchro initiale, il est pousse immediatement vers Nextcloud et conserve lors des fusions de comptes" }
+    { "version": "1.3.33", "notes": "Memo 'Signaler un bug' : vu une seule fois par membre, tous appareils confondus ; le memo n'apparait plus avant la fin de la synchro initiale, il est pousse immediatement vers Nextcloud et conserve lors des fusions de comptes" },
+    { "version": "1.3.34", "notes": "Fiche eleve et liste des eleves : affiche si l'eleve est reparti aujourd'hui dans une autre classe, avec le nom de l'enseignant et de la classe d'accueil ; Repartition des eleves : selection multiple et glisser-deposer groupe (deja en 1.3.32)" }
   ]
 }
