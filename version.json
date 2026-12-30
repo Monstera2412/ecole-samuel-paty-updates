@@ -1,8 +1,8 @@
 {
-  "version": "1.3.23",
+  "version": "1.3.24",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "c7a906bcb885e4c41e24907ae0cbfbe02a53e987d0d09bc7355431fd62a93132",
-  "notes": "Fenetre agrandie et au premier plan a chaque ouverture ; fond de la carte Mes formations corrige en theme sombre ; en-tetes plus propres et mieux ordonnes sur mobile",
+  "sha256": "150e27a7ee838d99b4e4652ea7caf0fec4ed7d55371b5140d87c457a5b5598c4",
+  "notes": "Icone arrondie : coins adoucis sur le Bureau, l'EXE et l'APK ; Raccourcis automatiques : creation du raccourci Bureau et epinglage barre des taches au premier lancement ; Connexion par role : un compte enseignant ne peut plus entrer en mode directeur (et inversement) ; Popups retravailles : signalement de probleme mieux cadre et mise a jour avec icone et section Quoi de neuf",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "5b91826d7e0d7617da277bb6c8f4af51b8c32d135fe9702abd83206b06517e8d"
+  "apkSha256": "8aef63c7cafbb3d88d43509d29995cafc35170b38e4f0ef28cc8c9cbfa67577d"
 }
