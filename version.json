@@ -1,8 +1,12 @@
 {
-  "version": "1.3.31",
+  "version": "1.3.32",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "0a360e186efbeddfee537b392cb87c7e70457c2b7523b4db70f49353be269124",
-  "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)",
+  "sha256": "d90a4a413bc573f0f2622fba3c60849fec2748e11a6a19b922e258a883468be2",
+  "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "288d4bbdf3050566f8c2437f4f46144302f309fbe91334359356a0d2a78334df"
+  "apkSha256": "c376b4581f2a7b65ab3904e7e8591a5dcd786722fea8b8579a2ed224ac74f096",
+  "history": [
+    { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
+    { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" }
+  ]
 }
