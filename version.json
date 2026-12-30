@@ -1,8 +1,8 @@
 {
-  "version": "1.3.26",
+  "version": "1.3.27",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "6b6af77af36dadf56ccb5619871b7d0f0d0bf956f15993a965f6cf31a1f2c30b",
-  "notes": "Memo Signaler un probleme : a la premiere ouverture des parametres, la page se grise et le bouton Signaler un probleme est mis en lumiere avec une fleche et une explication (bug ou idee transmis au developpeur, corrige a la prochaine mise a jour) ; Une seule fois par membre, sur tous les appareils",
+  "sha256": "285f6ee00956b0ab14f462fe353e8b4fa95e89eb1a420c6bbf8c7b444dbf329d",
+  "notes": "Bouton Bug ou idee : le bouton Signaler un probleme devient Bug ou idee ? ; Message au developpeur : le popup indique que le message est transmis au developpeur et corrige ou ajoute a la prochaine mise a jour",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "74a38e9bc81bc0204132a1c21ce806b5dd22b1082200193ca75e0c32994e5cab"
+  "apkSha256": "54d8b16663e0333a67a3f77799cd409a584b63050e06700fefc1d7d691f2e922"
 }
