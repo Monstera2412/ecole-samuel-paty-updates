@@ -1,10 +1,10 @@
 {
-  "version": "1.3.39",
+  "version": "1.3.40",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "edbed72a8370bcab6c2ebc782631540fc38a5d33579ee3b4c72544ef82324406",
-  "notes": "Android : pop-up au demarrage si l'application n'est pas autorisee a fonctionner sans restriction de batterie, avec bouton qui ouvre directement la page de parametres pour l'activer (necessaire pour les notifications app fermee)",
+  "sha256": "4e6eee28473c3007c8ab1b6fd95e65730ae13aec85a3bb2cb212589319990adf",
+  "notes": "Absences : nouvel onglet Toutes les absences (plus récente en haut) avec boutons Modifier et Supprimer. Pop-ups du bas : glissement fluide, empilement avec traits derrière, 5 secondes comptées seulement quand le pop-up est devant.",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "4da0495aa1f92983f04faa7da1e4a001c6b049b174db3104112b52db88bf6286",
+  "apkSha256": "1730cc0e5991b42a51daf06ddd742fd28b3e9c5c9fd33d8eefabc6babb7efe74",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
@@ -14,6 +14,7 @@
     { "version": "1.3.36", "notes": "Android : file de notifications en arriere-plan lue directement sur le Nextcloud toutes les 15 s, meme apres avoir balaye l'app des applications recentes ; absence et eleves a repartir notifies sans ouvrir l'app" },
     { "version": "1.3.37", "notes": "Toutes les notifications systeme passent maintenant par le file Nextcloud lu en arriere-plan par Android (meme app balayee des recents) ; notification systeme quand une nouvelle mise a jour est disponible" },
     { "version": "1.3.38", "notes": "Parametres directeur : nouveau bouton Tester sur tous les appareils qui envoie une notification systeme de test a tous les appareils via Nextcloud (y compris telephones Android en arriere-plan)" },
-    { "version": "1.3.39", "notes": "Android : pop-up au demarrage si l'application n'est pas autorisee a fonctionner sans restriction de batterie, avec bouton qui ouvre directement la page de parametres pour l'activer (necessaire pour les notifications app fermee)" }
+    { "version": "1.3.39", "notes": "Android : pop-up au demarrage si l'application n'est pas autorisee a fonctionner sans restriction de batterie, avec bouton qui ouvre directement la page de parametres pour l'activer (necessaire pour les notifications app fermee)" },
+    { "version": "1.3.40", "notes": "Absences : nouvel onglet Toutes les absences (plus récente en haut) avec boutons Modifier et Supprimer. Pop-ups du bas : glissement fluide, empilement avec traits derrière, 5 secondes comptées seulement quand le pop-up est devant." }
   ]
 }
