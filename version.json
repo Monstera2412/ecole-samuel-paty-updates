@@ -1,14 +1,15 @@
 {
-  "version": "1.3.34",
+  "version": "1.3.35",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "1f95a42ced6774a2adfa86deeef92827306f0a9ca5d6b2b89e70ac2f751feb56",
-  "notes": "Fiche eleve et liste des eleves : affiche si l'eleve est reparti aujourd'hui dans une autre classe, avec le nom de l'enseignant et de la classe d'accueil ; Repartition des eleves : selection multiple et glisser-deposer groupe (deja en 1.3.32)",
+  "sha256": "342d2ed2f1b9f25f52ff2a5a48264854daf6c677e7d8669a6bc726db558e26a5",
+  "notes": "Android : service de premier plan active en arriere-plan pour que la synchronisation continue et que les notifications systeme (absence, eleves a repartir, evenements, rappels) arrivent meme quand l'application n'est plus ouverte au premier plan",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "fc0545cd011e964ac0f475c39036e1d536af1a0cbc4a1e61db97db9c1a6ed1f5",
+  "apkSha256": "a39cb6c05a640dd7a0c5d0b9c78f4bb6f6eb0578d889b951e0e16f6eea943c0e",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
     { "version": "1.3.33", "notes": "Memo 'Signaler un bug' : vu une seule fois par membre, tous appareils confondus ; le memo n'apparait plus avant la fin de la synchro initiale, il est pousse immediatement vers Nextcloud et conserve lors des fusions de comptes" },
-    { "version": "1.3.34", "notes": "Fiche eleve et liste des eleves : affiche si l'eleve est reparti aujourd'hui dans une autre classe, avec le nom de l'enseignant et de la classe d'accueil ; Repartition des eleves : selection multiple et glisser-deposer groupe (deja en 1.3.32)" }
+    { "version": "1.3.34", "notes": "Fiche eleve et liste des eleves : affiche si l'eleve est reparti aujourd'hui dans une autre classe, avec le nom de l'enseignant et de la classe d'accueil ; Repartition des eleves : selection multiple et glisser-deposer groupe (deja en 1.3.32)" },
+    { "version": "1.3.35", "notes": "Android : service de premier plan active en arriere-plan pour que la synchronisation continue et que les notifications systeme (absence, eleves a repartir, evenements, rappels) arrivent meme quand l'application n'est plus ouverte au premier plan" }
   ]
 }
