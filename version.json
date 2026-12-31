@@ -1,10 +1,10 @@
 {
-  "version": "1.3.56",
+  "version": "1.3.57",
   "url": "APP%20ecole%20samuel%20paty%20%20v.1.exe",
-  "sha256": "fea790f466b30ce5b02e2f9ceb2284bbad8160d8f9a169ee3e8ca4c20f320d9c",
-  "notes": "Retour a l'ecran de chargement normal (logo + cercle qui tourne) ; suppression de l'ecran natif 1.3.55 qui bloquait le chargement.",
+  "sha256": "c5ae7d2d4f101d3844a14dce5a5ee3e604e7c760bee96707b0918063b14d3926",
+  "notes": "Ecran de chargement : logo + cercle qui tourne visibles des la premiere image, sans fond bleu nuit avant.",
   "apkUrl": "https://raw.githubusercontent.com/Monstera2412/ecole-samuel-paty-updates/main/E.P.%20Samuel%20Paty.apk",
-  "apkSha256": "c623ed2428235ea86445a125cd97218d58d7b6eb2695787a2638f23f43c4559d",
+  "apkSha256": "19368e1e952d87bb42d790a32f18694a71950a8538c21cdcb5f25e13b5a61d73",
   "history": [
     { "version": "1.3.31", "notes": "Apres une mise a jour, l'application revient au premier plan (relance prioritaire et plusieurs essais de mise au premier plan) ; Mise a jour plus rapide : telechargement direct, pas de second appel reseau au clic sur Installer, demarrage plus fluide (raccourcis et demarrage auto en arriere-plan, popup de reussite apres l'affichage de la page)" },
     { "version": "1.3.32", "notes": "Notifications : uniquement de vraies notifications système (Windows et Android), y compris app fermée ; suppression de la cloche et des fausses notifications dans l'application ; seul le message de réussite de mise à jour reste en bas à droite ; Répartition des élèves : sélection de plusieurs élèves puis glisser-déposer groupé ; Quoi de neuf : affiche les notes de toutes les versions sautées depuis celle installée" },
@@ -31,6 +31,7 @@
     { "version": "1.3.53", "notes": "Demarrage : plus d'ecran noir (fond bleu nuit et logo affiches tout de suite, sur ordinateur et Android) ; pop-ups : la fermeture glisse bien sur le cote (plus de chute vers le bas)" },
     { "version": "1.3.54", "notes": "Reglages : chaque section a sa couleur et son style (Compte & acces en bleu, Ecole & donnees en orange, Zone de danger en rouge, A propos en bleu) appliques aux cartes, icones, titres, bordures et boutons." },
     { "version": "1.3.55", "notes": "Version 1.3.55 : demarrage en arriere-plan sans ouvrir la fenetre ; ecran de demarrage avec le logo et un cercle qui tourne (plus d'ecran noir/bleu nuit au premier lancement)." },
-    { "version": "1.3.56", "notes": "Retour a l'ecran de chargement normal (logo + cercle qui tourne) ; suppression de l'ecran natif 1.3.55 qui bloquait le chargement." }
+    { "version": "1.3.56", "notes": "Retour a l'ecran de chargement normal (logo + cercle qui tourne) ; suppression de l'ecran natif 1.3.55 qui bloquait le chargement." },
+    { "version": "1.3.57", "notes": "Ecran de chargement : logo + cercle qui tourne visibles des la premiere image, sans fond bleu nuit avant." }
   ]
 }
